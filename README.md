@@ -33,17 +33,16 @@ Ao final desta aula, aluno será capaz de:
 * length() Quantidade de elementos
 * at() Acessa uma posição
 
-## Estrutura do Projeto
 
-```text
 ## Como executar
+
 ```bash
 |   git clone "https://github.com/carlosdcardoso-spec/JavaSriptFundamentos02"
 ```
 Entre na pasta
 ```bash
 |   cd JavaSriptFundamentos02
-
+```
 Execute qualquer arquivo JavaScript
 ```bash
 |   node jokenpo.js 
