@@ -14,7 +14,5 @@ console.log(numero % 5); //Operador
 // == Igual
 // === Estritamente igual
 // != Diferente
-// !== Estritamente diferente
-
-
-
+// !== Estritamente diferconsole.log(25 > 35); // false
+console.log(25 < 35); // true 
